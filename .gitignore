@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv_mac/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# Large files and model weights
+*.pt
+*.pth
+*.weights
+*.h5
+*.onnx
+
+# Data and cache
+data/*.json
+data/*.db
+data/*.sqlite
+cad_cache.json
+cad_db.json
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+inference_uploads/*
+!inference_uploads/.gitkeep
+
+# Backups
+backups/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+.npm
+
+# Yarn
+yarn.lock
+
+# Build outputs
+dist/
+build/
+
+# Test
+test_images/
+
+# Rendering outputs
+renders/
+runs/
+synthetic_data/dataset/
+synthetic_data/images/
+synthetic_data/labels/
+

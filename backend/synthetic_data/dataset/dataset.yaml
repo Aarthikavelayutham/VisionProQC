@@ -1,0 +1,5 @@
+names:
+  0: industrial_defect
+path: /Users/aarthi/Projects/VisionGuard_Ai/backend/synthetic_data/dataset
+train: images/train
+val: images/train
